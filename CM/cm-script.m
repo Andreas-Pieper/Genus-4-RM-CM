@@ -7,6 +7,8 @@
 
   Then run the following command in the directory ~/github/Genus-4-RM-CM/CM
 
+parallel -j 20 --timeout 86400 --joblog joblog-to-run --resume --eta --colsep '\|' -a to-run.txt magma -b label:={1} coeffs:={2} gal_label:={3} CM/cm-script.m
+
 parallel -j 25 --joblog joblog --eta --colsep '\|' -a CM-fields-deg-8.txt magma -b label:={1} coeffs:={2} gal_label:={3} CM/cm-script.m
 
 parallel -j 25 --joblog joblog --eta --colsep '\|' -a CM-fields-deg-8.txt --dry-run magma -b label:={1} coeffs:={2} gal_label:={3} CM/cm-script.m
