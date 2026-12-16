@@ -99,6 +99,7 @@ function Exponents()
 	return exps;
 end function;
 
+// FIXME: deal with case when there are 2 CM types
 function ExponentsMumfordType(G, poly)
   K<nu> := NumberField(poly);
   F := Subfields(K,2)[1][1]; // quadratic subfield
